@@ -1,0 +1,8 @@
+ipykernel
+langchain_community
+faiss-cpu
+pypdf
+streamlit
+langchain-text-splitters
+sentence_transformers
+langchain_hunggingface
